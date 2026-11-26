@@ -321,3 +321,12 @@ nav .menu a {
    justify-content: center;
    gap: 20px;
 }
+.tag {
+   background-color: #eef2ff; 
+   color: #3730a3;           
+   font-size: 0.78rem;
+   font-weight: 600;
+   padding: 4px 12px;
+   border-radius: 9999px;     
+   border: 1px solid #c7d2fe;
+ }
